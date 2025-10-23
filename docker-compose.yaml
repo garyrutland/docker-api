@@ -1,0 +1,12 @@
+---
+services:
+  app:
+    extends:
+      file: docker-compose.base.yaml
+      service: app
+    command:
+      - npm
+      - run
+      - dev
+    volumes:
+      - ./app:/app
